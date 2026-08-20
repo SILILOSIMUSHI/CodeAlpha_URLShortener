@@ -1,0 +1,25 @@
+{
+  "name": "codealpha_urlshortener",
+  "version": "1.0.0",
+  "description": "A simple URL shortener REST API built with Node.js, Express and SQLite for the CodeAlpha Backend Development Internship.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "url-shortener",
+    "nodejs",
+    "express",
+    "sqlite",
+    "codealpha"
+  ],
+  "author": "Sililo Simushi",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlite3": "^6.0.1",
+    "uuid": "^13.0.0"
+  }
+}
